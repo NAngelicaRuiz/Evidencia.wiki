@@ -139,4 +139,7 @@ main(String[] args): Punto de entrada. Inicializa el administrador (admin/1234),
 4: Visualizar citas (por doctor o paciente).  
 5: Modificar o cancelar cita.  
 6: Salir (guarda datos).  
-Maneja entrada del usuario con Scanner, valida datos, y muestra mensajes de error.
+Maneja entrada del usuario con Scanner, valida datos, y muestra mensajes de error.  
+
+## Diagrama de flujo del programa
+<img width="3840" height="3139" alt="Untitled diagram _ Mermaid Chart-2025-09-26-050453" src="https://github.com/user-attachments/assets/e125f08f-3739-4ef6-bbaf-4a117f8efa83" />
