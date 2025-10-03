@@ -49,14 +49,20 @@ Si las credenciales son incorrectas, el programa pedirá que las ingreses de nue
 
 ### Menú Principal  
 Una vez autenticado, se muestra el menú con las siguientes opciones:  
-1. Registrar Doctor: Ingresa ID, nombre, y especialidad del doctor. Ejemplo:ID: 1
-Nombre: Angie Ruiz
+1. Registrar Doctor:  
+Ingresa ID, nombre, y especialidad del doctor. Ejemplo:  
+ID: 1  
+Nombre: Angie Ruiz  
 Especialidad: Cardiología  
 
-2. Registrar Paciente: Ingresa ID y nombre del paciente. Ejemplo:ID: 1  
+2. Registrar Paciente:  
+Ingresa ID y nombre del paciente. Ejemplo:  
+ID: 1  
 Nombre: Juan Pérez  
 
-3. Crear Cita: Selecciona un paciente y doctor por ID, e ingresa fecha (YYYY-MM-DD), hora (HH:MM), y motivo. Ejemplo:Pacientes disponibles:  
+3. Crear Cita:  
+Selecciona un paciente y doctor por ID, e ingresa fecha (YYYY-MM-DD), hora (HH:MM), y motivo. Ejemplo:  
+Pacientes disponibles:  
 Paciente: Juan Pérez, ID: 1  
 ID de paciente: 1  
 Doctores disponibles:  
@@ -68,18 +74,23 @@ Motivo: Consulta
 
 Nota: El programa verifica que el doctor esté disponible (sin citas en la misma fecha y hora).  
 
-4. Visualizar Citas: Selecciona si quieres ver citas por doctor o paciente, luego ingresa el ID correspondiente. Ejemplo:Visualizar por (doctor/paciente):   doctor  
+4. Visualizar Citas:  
+Selecciona si quieres ver citas por doctor o paciente, luego ingresa el ID correspondiente.  
+Ejemplo:Visualizar por (doctor/paciente):   doctor  
 ID de doctor: 1  
 
 Esto muestra todas las citas asociadas, con detalles como ID de cita, fecha, hora, motivo, doctor, y paciente.  
 
-5. Modificar o Cancelar Cita: Ingresa el ID de la cita (mostrado en la opción 4), selecciona modificar (nueva fecha, hora, motivo) o cancelar. Ejemplo para modificar:ID de cita: <uuid>  
+5. Modificar o Cancelar Cita:  
+Ingresa el ID de la cita (mostrado en la opción 4), selecciona modificar (nueva fecha, hora, motivo) o cancelar.  
+Ejemplo para modificar:ID de cita: <uuid>  
 Acción (modificar/cancelar): modificar  
 Nueva fecha (YYYY-MM-DD): 2025-10-04  
 Nueva hora (HH:MM): 11:00  
 Nuevo motivo: Revisión  
 
-6. Salir: Guarda todos los datos en los archivos CSV y termina el programa.  
+6. Salir:   
+Guarda todos los datos en los archivos CSV y termina el programa.  
 
 ## Notas de Uso
 Persistencia: Los datos se guardan automáticamente en db/doctors.csv, db/patients.csv, y db/appointments.csv tras cada operación.  
